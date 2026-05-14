@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Student Management System</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; }
+  form { margin-bottom: 20px; }
+  input { margin-right: 10px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+  th { background-color: #f4f4f4; }
+  button { cursor: pointer; }
+  .error { color: red; font-size: 0.9em; margin-left: 10px; }
+</style>
+</head>
+<body>
+
+<h2>Student Management System</h2>
+
+<form id="studentForm" novalidate>
+  <label>
+    Name:
+    <input type="text" id="name" placeholder="Name" />
+    <span class="error" id="nameError"></span>
+  </label>
+  <br /><br />
+  <label>
+    Age:
+    <input type="number" id="age" placeholder="Age" />
+    <span class="error" id="ageError"></span>
+  </label>
+  <br /><br />
+  <label>
+    Course:
+    <input type="text" id="course" placeholder="Course" />
+    <span class="error" id="courseError"></span>
+  </label>
+  <br /><br />
+  <button type="submit">Add Student</button>
+</form>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Course</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody id="studentList"></tbody>
+</table>
+
+<script src="student.js"></script>
+</body>
+</html>
